@@ -1,0 +1,25 @@
+# Giao diện sáng: nền xám xanh nhạt, nhấn hổ phách/cam đậm, Fraunces + Be Vietnam Pro
+[theme]
+base = "light"
+primaryColor = "#B45309"
+backgroundColor = "#F4F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0E1726"
+linkColor = "#B45309"
+borderColor = "#C9D2DC"
+baseRadius = "12px"
+# Chữ to hơn mặc định (16px) để dễ đọc
+baseFontSize = 21
+font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Fraunces:https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap, Georgia, serif"
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+
+[server]
+headless = true
+
+[client]
+# Ẩn nút Deploy và menu nhà phát triển
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
