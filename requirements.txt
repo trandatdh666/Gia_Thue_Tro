@@ -1,0 +1,15 @@
+# Thư viện để chạy pipeline và dashboard (ghim phiên bản để file mô hình .pkl đọc được trên máy khác)
+requests==2.34.2
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+lightgbm==4.7.0
+shap==0.54.1
+statsmodels==0.15.0
+plotly==7.2.0
+folium==1.0.0
+joblib==1.6.0
+streamlit==1.68.0

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# Dữ liệu thô không đưa lên GitHub (vẫn giữ dữ liệu đã xử lý để người xem chạy lại được notebook)
+data/raw/

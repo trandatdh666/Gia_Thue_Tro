@@ -1,0 +1,6 @@
+# Thêm công cụ để mở notebook khi phát triển trên máy cá nhân
+-r requirements.txt
+jupyter
+nbconvert
+nbformat
+ipykernel
