@@ -1,0 +1,52 @@
+{
+  "n": 1321,
+  "cv": {
+    "baseline": {
+      "MAE_trieu": 1.009,
+      "MAPE_%": 33.4,
+      "R2": 0.035
+    },
+    "ridge": {
+      "MAE_trieu": 0.772,
+      "MAPE_%": 22.8,
+      "R2": 0.423
+    },
+    "text_tfidf": {
+      "MAE_trieu": 0.759,
+      "MAPE_%": 22.6,
+      "R2": 0.382
+    },
+    "lightgbm": {
+      "MAE_trieu": 0.718,
+      "MAPE_%": 20.8,
+      "R2": 0.472
+    },
+    "lightgbm_monotone": {
+      "MAE_trieu": 0.778,
+      "MAPE_%": 22.5,
+      "R2": 0.401
+    },
+    "lightgbm_text": {
+      "MAE_trieu": 0.656,
+      "MAPE_%": 18.8,
+      "R2": 0.558
+    },
+    "lightgbm_text (tin có diện tích)": {
+      "MAE_trieu": 0.609,
+      "MAPE_%": 18.5,
+      "R2": 0.643
+    },
+    "lightgbm_text (tin thiếu diện tích)": {
+      "MAE_trieu": 0.718,
+      "MAPE_%": 19.1,
+      "R2": 0.371
+    }
+  },
+  "dashboard_interval": {
+    "interval_multiplier": [
+      0.71,
+      1.405
+    ],
+    "interval_coverage_oof": 0.8
+  }
+}
